@@ -398,6 +398,14 @@ h1, h2, h3, h4, .heading-serif {
   .nav-container {
     padding: 0 1.5rem;
   }
+  .announcement-bar {
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.8rem 1rem;
+  }
+  .announcement-link {
+    margin-left: 0;
+  }
 }
 
 @media (max-width: 640px) {
