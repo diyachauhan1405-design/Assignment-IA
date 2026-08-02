@@ -614,6 +614,30 @@ h1, h2, h3, h4, .heading-serif {
   }
 }
 
+@media (max-width: 768px) {
+  .hero {
+    position: relative;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('/assets/sourdough_hero.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.12;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+  .hero-visual-card {
+    display: none;
+  }
+}
+
 .hero-content {
   display: flex;
   flex-direction: column;
