@@ -59,37 +59,6 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  transition: font-size 0.2s ease;
-}
-
-@media (max-width: 1200px) {
-  html {
-    font-size: 15.5px;
-  }
-}
-
-@media (max-width: 1024px) {
-  html {
-    font-size: 15px;
-  }
-}
-
-@media (max-width: 768px) {
-  html {
-    font-size: 14.5px;
-  }
-}
-
-@media (max-width: 480px) {
-  html {
-    font-size: 13.5px;
-  }
-}
-
-@media (max-width: 360px) {
-  html {
-    font-size: 12.5px;
-  }
 }
 
 body {
@@ -642,12 +611,6 @@ h1, h2, h3, h4, .heading-serif {
   }
 }
 
-@media (max-width: 480px) {
-  .hero-title {
-    font-size: 2.1rem;
-  }
-}
-
 .hero-title em {
   font-style: italic;
   color: var(--color-terracotta);
@@ -782,12 +745,6 @@ h1, h2, h3, h4, .heading-serif {
 @media (max-width: 768px) {
   .section-title {
     font-size: 2.1rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .section-title {
-    font-size: 1.75rem;
   }
 }
 
@@ -1530,18 +1487,6 @@ h1, h2, h3, h4, .heading-serif {
 .story-content h2 {
   font-size: 2.75rem;
   margin-bottom: 1.25rem;
-}
-
-@media (max-width: 768px) {
-  .story-content h2 {
-    font-size: 2.1rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .story-content h2 {
-    font-size: 1.75rem;
-  }
 }
 
 .story-content p {
