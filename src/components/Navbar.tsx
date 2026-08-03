@@ -21,7 +21,7 @@ export default function Navbar() {
   return (
     <>
       <header className="navbar" id="navbar" style={{ boxShadow: scrolled ? 'var(--shadow-md)' : 'none' }}>
-        <div className="container nav-container">
+        <div className="nav-container">
           <a href="#" className="logo" id="mainLogo">
             <div className="logo-icon">C</div>
             <div className="logo-text">
