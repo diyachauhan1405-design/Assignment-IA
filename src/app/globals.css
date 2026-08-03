@@ -860,6 +860,23 @@ h1, h2, h3, h4, .heading-serif {
   box-shadow: var(--shadow-sm);
 }
 
+@media (max-width: 768px) {
+  .shelf-tabs-nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 0.2rem 1rem 0.8rem 1rem;
+    margin: 0 -1.5rem 2rem -1.5rem;
+    scrollbar-width: none;
+  }
+  .shelf-tabs-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .shelf-tab-btn {
+    flex-shrink: 0;
+  }
+}
+
 .shelf-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
