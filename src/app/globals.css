@@ -1795,6 +1795,36 @@ h1, h2, h3, h4, .heading-serif {
   border-color: var(--color-terracotta);
 }
 
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .modal-container {
+    width: calc(100% - 2rem);
+    padding: 1.5rem 1.25rem;
+  }
+  .modal-header h3 {
+    font-size: 1.5rem;
+  }
+  .modal-header p {
+    font-size: 0.85rem;
+  }
+  .modal-close-btn {
+    top: 1rem;
+    right: 1rem;
+    width: 32px;
+    height: 32px;
+    font-size: 1.1rem;
+  }
+}
+
 /* FOOTER */
 .footer {
   background-color: var(--bg-dark);

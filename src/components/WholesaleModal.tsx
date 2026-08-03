@@ -47,7 +47,7 @@ export default function WholesaleModal() {
         </div>
 
         <form className="modal-form" onSubmit={handleSubmit}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="form-row">
             <div className="form-group">
               <label htmlFor="chefName" className="form-label">Your Name / Title</label>
               <input
@@ -74,7 +74,7 @@ export default function WholesaleModal() {
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="form-row">
             <div className="form-group">
               <label htmlFor="contactEmail" className="form-label">Email Address</label>
               <input
