@@ -1580,6 +1580,26 @@ h1, h2, h3, h4, .heading-serif {
   }
 }
 
+@media (max-width: 768px) {
+  .testimonials-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1.25rem;
+    padding: 0.5rem 1rem 1.5rem 1rem;
+    scrollbar-width: none;
+  }
+  
+  .testimonials-grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .testimonial-card {
+    flex: 0 0 295px;
+    scroll-snap-align: center;
+  }
+}
+
 .testimonial-card {
   background: var(--bg-surface);
   border-radius: var(--radius-lg);
