@@ -1145,7 +1145,22 @@ h1, h2, h3, h4, .heading-serif {
 
 @media (max-width: 600px) {
   .studio-options-grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 0.5rem;
+    padding-bottom: 0.2rem;
+    margin: 0 -0.5rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  .studio-options-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .studio-btn {
+    flex: 1 0 auto;
+    white-space: nowrap;
+    padding: 0.75rem 1rem;
   }
 }
 
